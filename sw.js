@@ -1,4 +1,4 @@
-const CACHE = "pizza-forno-v6";
+const CACHE = "pizza-forno-v7";
 const ASSETS = ["./", "index.html", "manifest.json"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
